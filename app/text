@@ -1,0 +1,49 @@
+
+
+
+# For each sheet in the parsed excel file, create a new entry in the results dict with the sheet name as the key and a dict of the following format as the value:
+        # {
+        #     "First name last name":{"points": "points value","number":"total number of participations","No1":1,"No2":2,"No3":3}
+        # }
+        # Please fallow the rules:
+
+        # Names are unique, so you don't have to worry about duplicates,
+        # Number - the number of times name is available in all sheets, for example if name is in first sheet, same name in 2nd sheet, in 3rd sheet so total participations is now 3 for that name
+        # Points- Total number of points gained by runner, to calculate points for one running event please fallow this rule:
+        #     1st place - 100 points
+        #     2nd place - 99 points
+        #     3rd place - 98 points
+
+        # 99th place - 2 points
+        # 100th place - 1 point
+        # 101th place and below - 0 points
+        # points column is not available in sheet, then calculate points based on place column
+
+        #output should be a dict of the following format:
+        # {
+        #     "Name":{"points": "points value","number":"total number of participations","No1":1,"No2":2,"No3":3}
+        # }
+
+
+        # At input, you got a dict from _process_input
+
+        # Please implement functionality that will return an HTML table as string. Some  method is a preferred way to do this.
+
+        # Table requirements:
+
+        # Rename  name column to name and surname
+        # Data should be ordered by points, number and name and surname descending where  points are most important,
+        # Row number/Index should start from ,
+        # Columns should have fallowing order:
+        # index
+        # name and surname
+        # points
+        # number
+        # points
+        # sorted alphabetically
+        # It should have id sport-result,
+        # It should have class  results and class table,
+        # Attribute border=2 should be present,
+        # None values should be filled with empty string,
+        # Numbers should be integers only,
+        # We indent our HTML code 2 spaces.
